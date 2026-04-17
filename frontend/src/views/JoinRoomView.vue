@@ -70,8 +70,11 @@ const error      = ref('')
 const canJoin = computed(() =>
   roomCode.value.length >= 4 && playerName.value.trim().length >= 1
 )
+// ดึงค่าจาก Env ถ้าไม่มีให้ใช้ URL ปัจจุบันแบบ Dynamic
+const API_BASE = import.meta.env.VITE_API_URL;
 
-const API = import.meta.env.VITE_API_URL ?? `http://${location.hostname}:8000`
+// ถ้าไม่มี Env ให้เดาจาก URL ปัจจุบัน (รองรับทั้ง http/https และ port 8000/80)
+const API = API_BASE ?? `${window.location.protocol}//${window.location.hostname}${window.location.port ? ':' + window.location.port : ''}`;
 
 async function joinRoom() {
   if (!canJoin.value || loading.value) return
