@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: ./backend
+    volumes:
+      - ./backend/data:/app/data  # เก็บข้อมูล JSON ไว้ที่เครื่องจริง ไม่ให้หายเวลา Restart
+    environment:
+      - NODE_ENV=production
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

@@ -1,0 +1,126 @@
+{
+  "88B42R": {
+    "config": {
+      "game_type": "spyfall",
+      "deck": [
+        "สนามบิน",
+        "โรงพยาบาล",
+        "โรงเรียน",
+        "ธนาคาร",
+        "ชายหาด",
+        "ร้านอาหาร",
+        "สวนสัตว์",
+        "คาสิโน",
+        "สถานีตำรวจ",
+        "พิพิธภัณฑ์",
+        "weq",
+        "w12"
+      ],
+      "options": {
+        "spyMode": true,
+        "spectatorNoCard": true
+      }
+    },
+    "status": "PLAYING",
+    "created_at": 1776439391,
+    "last_active": 1776439981,
+    "players": {
+      "8d79a552-2342-4800-986c-7b4537fdbda5": {
+        "name": "01",
+        "role": "HOST",
+        "status": "ALIVE",
+        "secret_card": "สวนสัตว์",
+        "is_online": false,
+        "joined_at": 1776439391,
+        "card_revealed": false
+      },
+      "89bf0afc-c5bb-4af4-9b58-36ae77a28295": {
+        "name": "02",
+        "role": "PLAYER",
+        "status": "ALIVE",
+        "secret_card": "สายลับ",
+        "is_online": false,
+        "joined_at": 1776439407,
+        "card_revealed": false
+      }
+    }
+  },
+  "22SZOR": {
+    "config": {
+      "game_type": "spyfall",
+      "deck": [
+        "สนามบิน",
+        "โรงพยาบาล",
+        "โรงเรียน",
+        "ธนาคาร",
+        "ชายหาด",
+        "ร้านอาหาร",
+        "สวนสัตว์",
+        "คาสิโน",
+        "สถานีตำรวจ",
+        "พิพิธภัณฑ์"
+      ],
+      "options": {
+        "spyMode": true,
+        "spectatorNoCard": true
+      }
+    },
+    "status": "LOBBY",
+    "created_at": 1776440756,
+    "last_active": 1776440756,
+    "players": {
+      "1d8ceaae-eb4e-4dfb-871c-7e0368c353e3": {
+        "name": "01",
+        "role": "HOST",
+        "status": "ALIVE",
+        "secret_card": null,
+        "is_online": false,
+        "joined_at": 1776440756
+      }
+    }
+  },
+  "OWOC5L": {
+    "config": {
+      "game_type": "spyfall",
+      "deck": [
+        "สนามบิน",
+        "โรงพยาบาล",
+        "โรงเรียน",
+        "ธนาคาร",
+        "ชายหาด",
+        "ร้านอาหาร",
+        "สวนสัตว์",
+        "คาสิโน",
+        "สถานีตำรวจ",
+        "พิพิธภัณฑ์"
+      ],
+      "options": {
+        "spyMode": true,
+        "spectatorNoCard": true
+      }
+    },
+    "status": "PLAYING",
+    "created_at": 1776441157,
+    "last_active": 1776441180,
+    "players": {
+      "1d8ceaae-eb4e-4dfb-871c-7e0368c353e3": {
+        "name": "01",
+        "role": "HOST",
+        "status": "ALIVE",
+        "secret_card": "โรงเรียน",
+        "is_online": true,
+        "joined_at": 1776441157,
+        "card_revealed": false
+      },
+      "71d765a0-c7fd-4d14-ba74-6b6897c58bbe": {
+        "name": "02",
+        "role": "PLAYER",
+        "status": "ALIVE",
+        "secret_card": "สายลับ",
+        "is_online": true,
+        "joined_at": 1776441177,
+        "card_revealed": false
+      }
+    }
+  }
+}

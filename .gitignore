@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+dist/
+.eslintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+
+# Docker
+.docker/
+
+# Environment Variables (สำคัญมาก)
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+backend/data/rooms.json  # ไม่ต้องเอาไฟล์ data ที่รันในเครื่องขึ้นไป

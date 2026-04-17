@@ -1,0 +1,25 @@
+# ไม่ต้องเอา node_modules เข้าไป เพราะเราสั่ง npm install ใน Dockerfile อยู่แล้ว
+node_modules/
+**/node_modules/
+
+# ไม่ต้องเอาไฟล์ Build เก่าเข้าไป
+dist/
+**/dist/
+
+# ไม่ต้องเอา Git เข้าไป
+.git
+.gitignore
+
+# ไม่ต้องเอาไฟล์ Python ที่ไม่จำเป็นเข้าไป
+__pycache__
+*.pyc
+.venv
+env
+
+# ไม่ต้องเอาไฟล์ Log หรือ Env เข้าไป
+*.log
+.env
+.dockerignore
+Dockerfile
+docker-compose.yml
+README.md
